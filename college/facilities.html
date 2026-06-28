@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Facilities - PDKVCET</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+/* Navigation */
+
+nav{
+    background:#003366;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+/* Banner */
+
+.banner{
+    height:300px;
+    background:linear-gradient(rgba(0,51,102,.6),rgba(0,51,102,.6)),url("facilities-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.banner h1{
+    font-size:48px;
+}
+
+.banner p{
+    font-size:20px;
+    margin-top:10px;
+}
+
+/* Section */
+
+.facilities{
+    width:90%;
+    max-width:1200px;
+    margin:60px auto;
+}
+
+.section-title{
+    text-align:center;
+    color:#003366;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+/* Cards */
+
+.facility-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+    text-align:center;
+}
+
+.card i{
+    color:#003366;
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    color:#003366;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#555;
+    line-height:1.7;
+}
+
+button{
+    margin-top:15px;
+    background:#003366;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0055aa;
+}
+
+/* Footer */
+
+footer{
+    background:#002244;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+nav{
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.banner h1{
+    font-size:32px;
+}
+
+.banner p{
+    font-size:17px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="department.html">Department</a>
+<a href="facilities.html">Facilities</a>
+<a href="gallery.html">Gallery</a>
+<a href="placement.html">Placement</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<!-- Banner -->
+
+<div class="banner">
+<div>
+<h1>Campus Facilities</h1>
+<p>Modern Infrastructure for Better Learning</p>
+</div>
+</div>
+
+<!-- Facilities -->
+
+<section class="facilities">
+
+<h2 class="section-title">Our Facilities</h2>
+
+<div class="facility-grid">
+
+<div class="card">
+<img src="library.jpg" alt="Library">
+<div class="card-content">
+<i class="fas fa-book"></i>
+<h3>Library</h3>
+<p>A well-stocked library with books, journals, and digital resources for students.</p>
+
+</div>
+</div>
+
+<div class="card">
+<img src="lab.jpg" alt="Computer Lab">
+<div class="card-content">
+<i class="fas fa-desktop"></i>
+<h3>Computer Labs</h3>
+<p>Modern computer laboratories with high-speed internet and updated software.</p>
+
+</div>
+</div>
+
+<div class="card">
+<img src="hostel.jpeg" alt="Hostel">
+<div class="card-content">
+<i class="fas fa-bed"></i>
+<h3>Hostel</h3>
+<p>Separate hostel facilities for boys and girls with a safe and comfortable environment.</p>
+
+</div>
+</div>
+
+<div class="card">
+<img src="transport.jpg" alt="Transport">
+<div class="card-content">
+<i class="fas fa-bus"></i>
+<h3>Transport</h3>
+<p>College buses provide safe and convenient transportation across Chennai.</p>
+
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+<h3>Prince Dr. K. Vasudevan College of Engineering & Technology</h3>
+<p>© 2026 All Rights Reserved.</p>
+</footer>
+
+<script>
+
+// Fade-in animation
+
+window.onload = function(){
+
+const cards = document.querySelectorAll(".card");
+
+cards.forEach((card,index)=>{
+
+card.style.opacity="0";
+card.style.transform="translateY(40px)";
+card.style.transition="all 0.8s ease";
+
+setTimeout(function(){
+
+card.style.opacity="1";
+card.style.transform="translateY(0)";
+
+},index*250);
+
+});
+
+}
+
+// Button action
+
+function showFacility(name){
+    alert("Welcome to the " + name + " facility.");
+}
+
+</script>
+
+</body>
+</html>

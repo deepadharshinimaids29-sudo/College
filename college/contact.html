@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact - PDKVCET</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+/* Navbar */
+
+nav{
+    background:#003366;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+/* Banner */
+
+.banner{
+    height:250px;
+    background:linear-gradient(rgba(0,51,102,.6),rgba(0,51,102,.6)),url("contact-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.banner h1{
+    font-size:45px;
+}
+
+/* Contact */
+
+.contact{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+}
+
+.section-title{
+    text-align:center;
+    color:#003366;
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.contact-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.contact-info,
+.contact-form{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.contact-info h3{
+    color:#003366;
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    margin-bottom:15px;
+    font-size:17px;
+    line-height:1.8;
+}
+
+.contact-info i{
+    color:#003366;
+    margin-right:10px;
+}
+
+.map-btn{
+    display:inline-block;
+    margin-top:15px;
+    background:#003366;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.map-btn:hover{
+    background:#0055aa;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+.contact-form textarea{
+    height:120px;
+    resize:none;
+}
+
+.contact-form button{
+    width:100%;
+    padding:12px;
+    background:#003366;
+    color:white;
+    border:none;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:#0055aa;
+}
+
+/* Footer */
+
+footer{
+    background:#002244;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+nav{
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.contact-container{
+    grid-template-columns:1fr;
+}
+
+.banner h1{
+    font-size:30px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="department.html">Department</a>
+<a href="facilities.html">Facilities</a>
+<a href="gallery.html">Gallery</a>
+<a href="placement.html">Placement</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+<!-- Banner -->
+
+<div class="banner">
+<h1>Contact Us</h1>
+</div>
+
+<!-- Contact -->
+
+<section class="contact">
+
+<h2 class="section-title">Get in Touch</h2>
+
+<div class="contact-container">
+
+<!-- Contact Info -->
+
+<div class="contact-info">
+
+<h3>College Address</h3>
+
+<p><i class="fas fa-map-marker-alt"></i>
+Prince Dr. K. Vasudevan College of Engineering and Technology<br>
+Medavakkam–Mambakkam Road,<br>
+Ponmar, Chennai - 600127.
+</p>
+
+<p><i class="fas fa-phone"></i>044-24991414</p>
+
+<p><i class="fas fa-mobile-alt"></i>9047040413</p>
+
+<p><i class="fas fa-envelope"></i>info@pdkvcet.ac.in</p>
+
+<a class="map-btn"
+href="https://maps.google.com/?q=Prince+Dr.+K.+Vasudevan+College+of+Engineering+and+Technology"
+target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+<!-- Contact Form -->
+
+<form class="contact-form" id="contactForm">
+
+<input type="text" id="name" placeholder="Your Name">
+
+<input type="email" id="email" placeholder="Your Email">
+
+<input type="text" id="phone" placeholder="Phone Number">
+
+<textarea id="message" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<h3>Prince Dr. K. Vasudevan College of Engineering & Technology</h3>
+
+<p>© 2026 All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+// Contact Form Validation
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+let name=document.getElementById("name").value.trim();
+let email=document.getElementById("email").value.trim();
+let phone=document.getElementById("phone").value.trim();
+let message=document.getElementById("message").value.trim();
+
+if(name=="" || email=="" || phone=="" || message==""){
+    alert("Please fill in all the fields.");
+    return;
+}
+
+alert("Thank you, " + name + "! Your message has been sent.");
+
+this.reset();
+
+});
+
+// Fade Animation
+
+window.onload=function(){
+
+const boxes=document.querySelectorAll(".contact-info,.contact-form");
+
+boxes.forEach((box,index)=>{
+
+box.style.opacity="0";
+box.style.transform="translateY(40px)";
+box.style.transition="all 0.8s ease";
+
+setTimeout(function(){
+
+box.style.opacity="1";
+box.style.transform="translateY(0)";
+
+},index*300);
+
+});
+
+};
+
+</script>
+
+</body>
+</html>
